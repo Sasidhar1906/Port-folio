@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gedela Sasidhar Chakrapani — Software, Data &amp; Algorithms</title>
+<meta name="description" content="Portfolio of Gedela Sasidhar Chakrapani — B.Tech EEE at ABV-IIITM Gwalior and BS in Data Science at IIT Madras. Builder of BizNova (ranked top of 2,600+ teams at HACKSAGON 2026), full-stack and AI projects, LeetCode 1695.">
+<meta name="theme-color" content="#F1EDE2">
+<meta property="og:title" content="Gedela Sasidhar Chakrapani — Portfolio">
+<meta property="og:description" content="Analog in. Software out. Full-stack, AI and competitive programming.">
+<meta property="og:type" content="website">
+
+<!-- Leave empty when the FastAPI backend serves this page (same origin).
+     On GitHub Pages, set it to the deployed backend URL, e.g. https://your-api.example.com -->
+<meta name="api-base" content="">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314160F'/%3E%3Cpath d='M3 20h6l3-10 4 14 3-8h3v-6h7' fill='none' stroke='%23FF5B1F' stroke-width='2.4'/%3E%3C/svg%3E">
+
+<script>
+  // Set the theme before first paint so there is no flash.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+    document.documentElement.classList.add('js');
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="mark" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 44 20" aria-hidden="true"><path d="M1 13h8l4-10 6 16 4-10h5V5h8v8h7" /></svg>
+      <span>GSC&#8209;1906</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about"><i>01</i>About</a></li>
+        <li><a href="#skills"><i>02</i>Skills</a></li>
+        <li><a href="#work"><i>03</i>Work</a></li>
+        <li><a href="#log"><i>04</i>Milestones</a></li>
+        <li><a href="#contact"><i>05</i>Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme" type="button" id="theme-toggle" aria-label="Switch colour theme">
+      <span class="theme-knob" aria-hidden="true"></span>
+      <span class="theme-label" id="theme-label">Light</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="sheet-head">
+        <span>Datasheet · Rev. 2026.12</span>
+        <span class="status"><b></b>Open to opportunities</span>
+        <span class="hide-s">ABV-IIITM Gwalior · IIT Madras</span>
+      </div>
+
+      <h1 class="name">
+        <span class="line"><span>Gedela</span></span>
+        <span class="line"><span>Sasidhar</span></span>
+        <span class="line"><span class="hot">Chakrapani</span></span>
+      </h1>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="tagline">Analog in. <em>Software out.</em></p>
+          <p class="lede">B.Tech Electrical &amp; Electronics student at ABV-IIITM Gwalior, pursuing a BS in Data Science at IIT Madras alongside it. I build full-stack and AI products — one of them, BizNova, ranked top of 2,600+ teams at HACKSAGON 2026.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="#work">View my work <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <figure class="scope" aria-label="Animated oscilloscope: an analog sine wave on channel 1 is converted into a digital square wave on channel 2">
+          <div class="scope-bar">
+            <span class="ch ch1">CH1 · Analog — EEE</span>
+            <span class="ch ch2">CH2 · Digital — Software</span>
+          </div>
+          <canvas id="scope" width="640" height="360"></canvas>
+          <figcaption>
+            <span>Fig. 0 — move your pointer across the screen to change the input frequency</span>
+            <span id="scope-freq">f = 2.0 Hz</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <dl class="specs">
+        <div><dt>CGPA</dt><dd>8.34<small>/10</small></dd></div>
+        <div><dt>LeetCode</dt><dd><span data-live="lc-rating">1695</span><small>rating</small></dd></div>
+        <div><dt>Codeforces</dt><dd><span data-live="cf-rating">1239</span><small>Pupil</small></dd></div>
+        <div><dt>LeetCode solved</dt><dd>630<small>+</small></dd></div>
+        <div><dt>HACKSAGON 2026</dt><dd>#1<small>of 2,600+ teams</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============================ ABOUT ============================ -->
+  <section class="sec" id="about">
+    <div class="wrap sec-grid">
+      <header class="sec-head">
+        <span class="sec-no">01</span>
+        <h2>About</h2>
+        <p>General description</p>
+      </header>
+      <div class="sec-body">
+        <p class="big" data-reveal>My degree is rooted in <mark>circuits and systems</mark>. My real pull is toward <mark>software</mark>.</p>
+        <div class="cols" data-reveal>
+          <p>I'm a B.Tech student in Electrical and Electronics Engineering at <strong>ABV-IIITM Gwalior</strong>, pursuing a <strong>BS in Data Science at IIT Madras</strong> alongside it.</p>
+          <p>That pull toward software has been built out through full-stack and AI products, routing research and steady competitive programming. <strong>BizNova</strong>, my retail platform for small shop owners, has placed at three hackathons. I also help run large student events — most recently coordinating logistics for 1000+ participants at an inter-IIIT sports fest.</p>
+        </div>
+
+        <ul class="edu" data-reveal>
+          <li><span class="edu-when">Aug 2024 – May 2028</span><div><h3>ABV-Indian Institute of Information Technology and Management, Gwalior</h3><p>B.Tech in Electrical and Electronics Engineering</p></div><b>8.34<small>/10 CGPA</small></b></li>
+          <li><span class="edu-when">Jan 2025 – May 2029</span><div><h3>IIT Madras</h3><p>BS in Data Science</p></div><b>7.28<small>/10 CGPA</small></b></li>
+          <li><span class="edu-when">Jun 2022 – Apr 2024</span><div><h3>Sri Chaitanya</h3><p>Class 12th</p></div><b>89.7<small>%</small></b></li>
+        </ul>
+
+        <div class="table-wrap" data-reveal>
+          <table class="chars">
+            <caption>Table 1 — Characteristics <span class="live-tag" id="live-tag" hidden>● live</span></caption>
+            <thead>
+              <tr><th>Parameter</th><th class="hide-s">Symbol</th><th>Value</th><th>Unit</th><th class="hide-s">Conditions</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>CGPA, B.Tech EEE</td><td class="hide-s sym">G<sub>btech</sub></td><td class="val">8.34</td><td>/ 10</td><td class="hide-s">ABV-IIITM Gwalior</td></tr>
+              <tr><td>CGPA, BS Data Science</td><td class="hide-s sym">G<sub>bs</sub></td><td class="val">7.28</td><td>/ 10</td><td class="hide-s">IIT Madras</td></tr>
+              <tr><td>LeetCode contest rating</td><td class="hide-s sym">R<sub>lc</sub></td><td class="val" data-live="lc-rating">1695</td><td>pts</td><td class="hide-s">21 rated contests</td></tr>
+              <tr><td>LeetCode problems solved</td><td class="hide-s sym">N<sub>lc</sub></td><td class="val">630+</td><td>problems</td><td class="hide-s">DSA</td></tr>
+              <tr><td>Codeforces max rating</td><td class="hide-s sym">R<sub>cf</sub></td><td class="val" data-live="cf-rating">1239</td><td>pts</td><td class="hide-s">Pupil · 12 rated contests</td></tr>
+              <tr><td>Best Codeforces global rank</td><td class="hide-s sym">K<sub>cf</sub></td><td class="val">1847</td><td>—</td><td class="hide-s">Codeforces Round 1119</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SKILLS ============================ -->
+  <section class="sec" id="skills">
+    <div class="wrap sec-grid">
+      <header class="sec-head">
+        <span class="sec-no">02</span>
+        <h2>Skills</h2>
+        <p>Pin description</p>
+        <svg class="chip" viewBox="0 0 120 150" aria-hidden="true">
+          <rect x="30" y="10" width="60" height="130" rx="3"/>
+          <path d="M52 10a8 8 0 0 0 16 0"/>
+          <g class="pins">
+            <path d="M30 30H12M30 52H12M30 74H12M30 96H12M30 118H12M90 30h18M90 52h18M90 74h18M90 96h18M90 118h18"/>
+          </g>
+          <text x="60" y="80" text-anchor="middle" transform="rotate(-90 60 80)">GSC-1906</text>
+        </svg>
+      </header>
+      <div class="sec-body">
+        <ol class="pins-list">
+          <li data-reveal>
+            <span class="pin">1</span>
+            <h3>Languages</h3>
+            <ul><li>C++</li><li>C</li><li>Python</li><li>Java (basic)</li><li>SQL</li></ul>
+          </li>
+          <li data-reveal>
+            <span class="pin">2</span>
+            <h3>Backend</h3>
+            <ul><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT authentication</li><li>Prisma ORM</li></ul>
+          </li>
+          <li data-reveal>
+            <span class="pin">3</span>
+            <h3>Databases</h3>
+            <ul><li>MongoDB</li><li>SQLite</li></ul>
+          </li>
+          <li data-reveal>
+            <span class="pin">4</span>
+            <h3>Frontend</h3>
+            <ul><li>HTML5</li><li>CSS3</li><li>React.js</li><li>Next.js</li><li>Tailwind CSS</li><li>Vite</li></ul>
+          </li>
+          <li data-reveal>
+            <span class="pin">5</span>
+            <h3>AI &amp; data</h3>
+            <ul><li>Machine learning</li><li>Generative AI</li><li>Gemini API</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Scikit-Learn</li></ul>
+          </li>
+          <li data-reveal>
+            <span class="pin">6</span>
+            <h3>Tools</h3>
+            <ul><li>Git</li><li>GitHub</li><li>Playwright</li><li>CI/CD</li><li>Jupyter</li></ul>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ WORK ============================ -->
+  <section class="sec" id="work">
+    <div class="wrap sec-grid">
+      <header class="sec-head">
+        <span class="sec-no">03</span>
+        <h2>Work</h2>
+        <p>Application examples</p>
+      </header>
+      <div class="sec-body">
+
+        <article class="proj" data-reveal>
+          <div class="fig">
+            <svg viewBox="0 0 400 240" role="img" aria-label="Diagram: audit findings ranked by a severity score of impact times reach times certainty">
+              <g class="f-text">
+                <text x="24" y="34">SEVERITY = IMPACT × REACH × CERTAINTY</text>
+                <text x="24" y="78">RENDERING</text><text x="24" y="114">STRUCTURED DATA</text><text x="24" y="150">CRAWL ACCESS</text><text x="24" y="186">FRESHNESS</text><text x="24" y="222">ENGAGEMENT</text>
+                <text x="352" y="78" class="f-hot-t">FIX 1</text>
+              </g>
+              <g class="f-line"><path d="M24 46h352M150 56v172"/></g>
+              <rect class="f-sev" x="150" y="64" width="190" height="20"/>
+              <g class="f-bars">
+                <rect x="150" y="100" width="150" height="20"/><rect x="150" y="136" width="112" height="20"/><rect x="150" y="172" width="74" height="20"/><rect x="150" y="208" width="40" height="20"/>
+              </g>
+            </svg>
+            <span class="fig-cap">Fig. 1 — findings ranked by severity (illustrative)</span>
+          </div>
+          <div class="proj-body">
+            <span class="proj-no">Ex. 01 · Python · Aug – Oct 2026</span>
+            <h3>Brand AI Readiness Audit</h3>
+            <p>A Python audit engine (~10K lines) that evaluates how visible a website is in AI search (GEO) — across crawl accessibility, rendering, structured data, content freshness and user engagement.</p>
+            <dl class="metrics">
+              <div><dt>Agent Skills</dt><dd>9</dd></div>
+              <div><dt>Checks</dt><dd>70+</dd></div>
+              <div><dt>Unit tests</dt><dd>100+</dd></div>
+              <div><dt>Test sites</dt><dd>35</dd></div>
+            </dl>
+            <ul class="points">
+              <li>Read-only crawler that respects robots.txt, discovers pages from sitemaps and links, and compares raw HTML with browser-rendered content.</li>
+              <li>Severity scoring engine (impact × reach × certainty) that ranks findings into a step-by-step action plan, every issue backed by a cited page URL.</li>
+              <li>100+ unit tests and 35 test websites to minimise false positives, validated against live websites.</li>
+            </ul>
+            <ul class="stack"><li>Python</li><li>Playwright</li><li>Web crawling</li><li>JSON-LD</li><li>JSON Schema</li><li>Unit testing</li><li>Agent Skills</li></ul>
+            <div class="proj-links">
+              <a class="link" href="https://github.com/psp2535/AdobeUniversityHackathon26" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj flip" data-reveal>
+          <div class="fig">
+            <svg viewBox="0 0 400 240" role="img" aria-label="Diagram: a road network graph with the optimised route highlighted">
+              <g class="f-line">
+                <path d="M40 60h80l60-30h90l90 40M40 60l30 70 80 10 70-40 80 20 60-20M70 130l-20 70h110l40-50M150 140l10 60M220 100l-40-70M200 150l90 50h70l0-130M300 120l-10 80"/>
+              </g>
+              <path class="f-route" pathLength="100" d="M40 60l30 70 80 10 70-40 80 20 60-20"/>
+              <g class="f-node">
+                <circle cx="40" cy="60" r="5"/><circle cx="120" cy="60" r="4"/><circle cx="180" cy="30" r="4"/><circle cx="270" cy="30" r="4"/><circle cx="70" cy="130" r="4"/><circle cx="150" cy="140" r="4"/><circle cx="220" cy="100" r="4"/><circle cx="300" cy="120" r="4"/><circle cx="50" cy="200" r="4"/><circle cx="160" cy="200" r="4"/><circle cx="200" cy="150" r="4"/><circle cx="290" cy="200" r="4"/><circle cx="360" cy="200" r="4"/><circle cx="360" cy="70" r="5"/>
+              </g>
+              <g class="f-text">
+                <text x="28" y="44">SRC</text><text x="346" y="54">DST</text>
+              </g>
+            </svg>
+            <span class="fig-cap">Fig. 2 — optimised route over a road graph (illustrative)</span>
+          </div>
+          <div class="proj-body">
+            <span class="proj-no">Ex. 02 · Optimisation · May – Jul 2026</span>
+            <h3>Traffic AI — Intelligent Multi-Depot Vehicle Routing</h3>
+            <p>Reproduced the baseline routing model from an IEEE T-ITS 2025 paper — greedy stop ordering plus Dijkstra's shortest path on Microsoft's T-Drive dataset — then beat it.</p>
+            <dl class="metrics">
+              <div><dt>Route distance</dt><dd>−13%</dd></div>
+              <div><dt>Fuel use</dt><dd>−14%</dd></div>
+              <div><dt>Travel time</dt><dd>−18%</dd></div>
+              <div><dt>Vehicles</dt><dd>1,000</dd></div>
+            </dl>
+            <ul class="points">
+              <li>Processed GPS logs of 1,000 Beijing taxis into 1.3 million clean GPS points and 18K+ trips.</li>
+              <li>Replaced greedy stop ordering with Ant Colony Optimization, cutting route distance by 13% and fuel use by 14%.</li>
+              <li>Added time-dependent Dijkstra using hourly traffic speeds; combined with ACO it cut travel time by 18% against the base model.</li>
+            </ul>
+            <ul class="stack"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Ant Colony Optimization</li><li>Dijkstra</li></ul>
+            <div class="proj-links">
+              <a class="link" href="https://fleetmaster-api.vercel.app/" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+              <a class="link" href="https://github.com/psp2535/td-dijkstra-aco-router" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" data-reveal>
+          <div class="fig">
+            <svg viewBox="0 0 400 240" role="img" aria-label="Diagram: a retail dashboard bar chart next to an AI assistant panel">
+              <g class="f-line"><path d="M30 200h210M30 40v160"/></g>
+              <g class="f-bars">
+                <rect x="48" y="130" width="22" height="70"/><rect x="82" y="104" width="22" height="96"/><rect x="116" y="148" width="22" height="52"/><rect x="150" y="84" width="22" height="116"/><rect x="184" y="112" width="22" height="88"/>
+              </g>
+              <path class="f-route still" d="M59 118l34-30 34 40 34-62 34 26"/>
+              <g class="f-box"><rect x="262" y="40" width="118" height="160"/></g>
+              <g class="f-line"><path d="M262 66h118M276 92h60M306 118h60M276 144h74M306 170h44"/></g>
+              <g class="f-text">
+                <text x="272" y="58">AI ASSISTANT</text>
+                <text x="30" y="30">SALES · STOCK · PROFIT</text>
+              </g>
+            </svg>
+            <span class="fig-cap">Fig. 3 — dashboard + assistant (illustrative)</span>
+          </div>
+          <div class="proj-body">
+            <span class="proj-no">Ex. 03 · MERN + AI · Oct 2025 – Apr 2026</span>
+            <h3>BizNova — AI-Integrated Retail Platform</h3>
+            <p>A deployed full-stack MERN platform that lets small retailers manage inventory, sales, expenses and profit reports, with dedicated interfaces for retailers, customers and wholesalers.</p>
+            <dl class="metrics">
+              <div><dt>REST APIs</dt><dd>20+</dd></div>
+              <div><dt>Collections</dt><dd>13</dd></div>
+              <div><dt>Indexes</dt><dd>35+</dd></div>
+              <div><dt>Languages</dt><dd>3</dd></div>
+            </dl>
+            <ul class="points">
+              <li>20+ Node.js/Express REST APIs with JWT auth, role-based access, rate limiting and parallel queries (Promise.all).</li>
+              <li>13 MongoDB collections with 35+ compound and geospatial indexes, aggregation pipelines and $near geo-queries.</li>
+              <li>Gemini 2.5 Flash powers an AI business assistant and a bill scanner that updates inventory from photos, plus voice and text commands in English, Hindi and Telugu.</li>
+            </ul>
+            <ul class="stack"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Gemini API</li></ul>
+            <div class="proj-links">
+              <a class="link" href="https://smart-kirana-beta.vercel.app/" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+              <a class="link" href="https://github.com/psp2535/Smart-Kirana" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ MILESTONES ============================ -->
+  <section class="sec" id="log">
+    <div class="wrap sec-grid">
+      <header class="sec-head">
+        <span class="sec-no">04</span>
+        <h2>Milestones</h2>
+        <p>Achievements &amp; leadership</p>
+      </header>
+      <div class="sec-body">
+        <ol class="log">
+          <li data-reveal>
+            <span class="log-tag">Hackathon · Winner, 2nd place</span>
+            <h3>AI for All Hackathon 2026</h3>
+            <p>Winner (2nd place) among 1500+ teams at the AI Impact Summit with an upgraded BizNova, an AI-integrated retail platform for small shop owners.</p>
+            <a class="link" href="https://drive.google.com/file/d/1kMJjGju1e3JVxvkFSV3cYLGp8i2FZPsp/view?usp=sharing" target="_blank" rel="noopener">Certificate <span aria-hidden="true">↗</span></a>
+          </li>
+          <li data-reveal>
+            <span class="log-tag">Hackathon · Top performer</span>
+            <h3>HACKSAGON 2026</h3>
+            <p>Top Performer — top 1 of 2,600+ teams — with the final BizNova release, featuring an AI bill scanner, voice commands in English, Hindi and Telugu, and nearby-wholesaler search.</p>
+            <a class="link" href="https://drive.google.com/file/d/1_YvLvVGh9_entYf185ibKUyapuRnZ7UN/view?usp=sharing" target="_blank" rel="noopener">Certificate <span aria-hidden="true">↗</span></a>
+          </li>
+          <li data-reveal>
+            <span class="log-tag">Buildathon · Finalist</span>
+            <h3>OpenAI × NxtWave Buildathon 2025</h3>
+            <p>Finalist with the first prototype of BizNova, an AI-powered inventory and sales platform for small retailers.</p>
+            <a class="link" href="https://drive.google.com/file/d/1py2PtYTlPQ34xlFRMJoJAGlmhdeubggl/view?usp=sharing" target="_blank" rel="noopener">Certificate <span aria-hidden="true">↗</span></a>
+          </li>
+          <li data-reveal>
+            <span class="log-tag">Competitive programming</span>
+            <h3>LeetCode <span data-live="lc-rating">1695</span> · Codeforces Pupil</h3>
+            <p>Solved 630+ DSA problems on LeetCode with a contest rating of 1695 across 21 rated contests. Pupil on Codeforces (max rating 1239) across 12 rated contests, with best global ranks 1847 (Codeforces Round 1119) and 6874 (Educational Codeforces Round 193).</p>
+          </li>
+          <li data-reveal>
+            <span class="log-tag">Leadership</span>
+            <h3>TWARAN &amp; Infotsav</h3>
+            <p>Supervised accommodation logistics and volunteer coordination for 1000+ participants at TWARAN, the inter-IIIT sports fest; core team member at Infotsav, organising technical competitions for 1000+ participants.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CONTACT ============================ -->
+  <section class="sec contact" id="contact">
+    <div class="wrap sec-grid">
+      <header class="sec-head">
+        <span class="sec-no">05</span>
+        <h2>Contact</h2>
+        <p>Always up for a good conversation</p>
+      </header>
+      <div class="sec-body">
+        <p class="big" data-reveal>Let's build something <mark>great together.</mark></p>
+
+        <div class="contact-grid">
+          <form class="form" id="contact-form" novalidate data-reveal>
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80">
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="120">
+            </div>
+            <div class="field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" rows="5" required minlength="10" maxlength="2000"></textarea>
+            </div>
+            <!-- honeypot: real people never see or fill this -->
+            <div class="hp" aria-hidden="true">
+              <label for="f-website">Website</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-foot">
+              <button class="btn btn-solid" type="submit" id="contact-submit">Send message <span aria-hidden="true">→</span></button>
+              <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <ul class="links" data-reveal>
+            <li><a href="mailto:gsasidhar06@gmail.com"><span>Email</span><b>gsasidhar06@gmail.com</b></a></li>
+            <li><a href="tel:+919025174284"><span>Phone</span><b>+91 90251 74284</b></a></li>
+            <li><a href="https://github.com/Sasidhar1906" target="_blank" rel="noopener"><span>GitHub</span><b>Sasidhar1906 ↗</b></a></li>
+            <li><a href="https://www.linkedin.com/in/gedela-sasidhar-chakrapani-3b2124326/" target="_blank" rel="noopener"><span>LinkedIn</span><b>gedela-sasidhar-chakrapani ↗</b></a></li>
+            <li><a href="https://leetcode.com/u/sasidhar1906/" target="_blank" rel="noopener"><span>LeetCode</span><b>sasidhar1906 ↗</b></a></li>
+            <li><a href="https://codeforces.com/profile/Sasidhar1906" target="_blank" rel="noopener"><span>Codeforces</span><b>Sasidhar1906 ↗</b></a></li>
+            <li><a href="https://www.codechef.com/users/team_bug_60" target="_blank" rel="noopener"><span>CodeChef</span><b>team_bug_60 ↗</b></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>© 2026 Gedela Sasidhar Chakrapani</span>
+    <span>ABV-IIITM Gwalior · IIT Madras</span>
+    <span>Hand-written HTML, CSS &amp; JS · FastAPI</span>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
